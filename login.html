@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login - Vaultly</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="topbar"><h1>Vaultly</h1></header>
+      <main class="card">
+        <h2>Sign in</h2>
+        <label>Email<input id="login-email" type="email" placeholder="you@domain.com"></label>
+        <label>Password<input id="login-password" type="password" placeholder="account password"></label>
+        <label>Master password<input id="login-master" type="password" placeholder="master password"></label>
+        <div class="row">
+          <button class="btn primary" id="login-btn">Sign in</button>
+          <a class="btn ghost" href="signup.html">Create account</a>
+        </div>
+      </main>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="crypto.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>
